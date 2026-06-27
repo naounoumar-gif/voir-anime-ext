@@ -1,0 +1,15 @@
+{
+  "name": "Voir-Anime",
+  "url": "https://raw.githubusercontent.com/naounoumar-gif/voir-anime-ext/main/repo.json",
+  "version": 1,
+  "plugins": [
+    {
+      "name": "Voir-Anime",
+      "version": "1.0",
+      "url": "https://github.com/naounoumar-gif/voir-anime-ext/raw/main/VoirAnime.cs3",
+      "iconUrl": "https://voir-anime.to/wp-content/uploads/2020/09/voir-anime-logo.png",
+      "tvTypes": ["Anime"],
+      "language": "fr"
+    }
+  ]
+}
